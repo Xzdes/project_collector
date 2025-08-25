@@ -1,0 +1,11 @@
+[package]
+name = "project_collector"
+version = "1.0.0"
+edition = "2021"
+authors = ["Xzdes"] 
+description = "A utility to collect all relevant project files into a single text file, respecting .gitignore."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+ignore = "0.4.22"
